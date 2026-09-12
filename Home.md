@@ -1,0 +1,3 @@
+Welcome to the REYHELADO wiki!
+El patron busca ahorrar espacio utilizado revisando en FabricaGunter, verifica si la variante Gunter ya existe, si existe retorna la referencia compartida, si no existe aun, crea una variante nueva, es decir cuando exista una cantidadgrande de Gunters se asigna la memoria a 2 instancias reales de Gunters, a diferencia de hacerlo sin el modelo Flyweight.
+Sin Flyweight instancia una variante nueva por cada Gunter nuevo que salga, Aumentando la cantidad de memoria utilizada para el proyecto
